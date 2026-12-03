@@ -10,8 +10,8 @@
  */
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        ListNode baslangic = new ListNode();
-        ListNode nodeSum = baslangic;
+        ListNode dummy = new ListNode();
+        ListNode nodeSum = dummy;
         ListNode nodeL1 = l1;
         ListNode nodeL2 = l2;
         int carry = 0;
@@ -34,6 +34,6 @@ class Solution {
             nodeSum = nodeSum.next;
         }
 
-        return baslangic.next;
+        return dummy.next;
     }
 }
